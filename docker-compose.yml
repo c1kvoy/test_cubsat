@@ -1,0 +1,21 @@
+services:
+  gateway:
+    build:
+      context: ./gateway
+    ports:
+      - "8080:8080"
+    depends_on:
+      - sat-sim
+      - mag-sim
+
+  sat-sim:
+    build:
+      context: ./sat-sim
+    ports:
+      - "8081:8081"
+
+  mag-sim:
+    build:
+      context: ./mag-sim
+    ports:
+      - "8082:8082"

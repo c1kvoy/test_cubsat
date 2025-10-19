@@ -1,0 +1,11 @@
+# Ignore build directories and temporary files from host
+**/build
+**/CMakeFiles
+**/*.o
+**/*.swp
+**/.git
+**/test
+*.log
+/.vscode
+venv/
+__pycache__/
